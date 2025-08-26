@@ -1,0 +1,96 @@
+.container {
+  padding: 20px;
+  padding-bottom: 80px; /* Add padding to prevent content from being hidden behind fixed button */
+}
+  
+  .rooms-list {
+    margin-top: 30px;
+  }
+  
+  .room-card {
+    display: flex;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .room-image {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .room-details {
+    padding: 20px;
+    flex: 1;
+  }
+  
+  .room-type {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .room-price {
+    font-size: 20px;
+    color: #ff7f50;
+    margin-bottom: 10px;
+  }
+  
+  .room-capacity,
+  .room-amenities {
+    margin-bottom: 10px;
+    color: #666;
+  }
+  
+  .proceed-section {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+  }
+  
+  .proceed-btn {
+    padding: 15px 25px;
+    font-size: 18px;
+    border-radius: 50px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .error {
+    color: #f01707;
+    text-align: center;
+    padding: 50px;
+  }
+  
+  .no-rooms {
+    text-align: center;
+    padding: 50px;
+    font-size: 20px;
+    color: #666;
+  }
+  
+  .no-rooms button {
+    margin-top: 20px;
+  }
+
+  .btn {
+  background-color: #e0e0e0;
+  color: #000;
+  border: none;
+  padding: 10px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #d5d5d5;
+}
+
+.btn.selected {
+  background-color: #e20000; /* Green for selected */
+  color: white;
+}

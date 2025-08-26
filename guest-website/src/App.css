@@ -1,0 +1,141 @@
+/* App.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.btn {
+  max-width: fit-content;
+  padding: 10px 20px;
+  background-color: #ff7f50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #ff6347;
+}
+
+.btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.room-card {
+  /* Your existing card styles */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Add box-shadow to transition */
+}
+
+.room-card:hover {
+  transform: scale(1.02); /* Slight zoom effect (3% larger) */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); /* Enhanced shadow for depth */
+  z-index: 10; /* Bring hovered card above others */
+}
+
+.room-image {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.room-details {
+  padding: 20px;
+  flex: 1;
+}
+
+.room-type {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.room-price {
+  font-size: 20px;
+  color: #ff7f50;
+  margin-bottom: 10px;
+}
+
+.room-capacity, .room-amenities {
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.select-btn {
+  background-color: #4CAF50;
+  margin-top: 10px;
+}
+
+.select-btn.selected {
+  background-color: #f44336;
+}
+
+.booking-summary {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.guest-form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.guest-list {
+  margin-top: 20px;
+}
+
+.guest-item {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.no-rooms {
+  text-align: center;
+  padding: 50px;
+  font-size: 20px;
+  color: #666;
+}

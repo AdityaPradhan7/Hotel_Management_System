@@ -1,0 +1,51 @@
+.guest-form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+  }
+  
+  .guest-list {
+    margin-top: 20px;
+  }
+  
+  .guest-item {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .remove-btn {
+    background-color: #f44336;
+    padding: 5px 10px;
+    font-size: 14px;
+  }
+  
+  .complete-btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 18px;
+    display: block;
+    width: 100%;
+  }
+  
+  .booking-complete {
+    text-align: center;
+    padding: 50px;
+  }
+  
+  .booking-complete h2 {
+    color: #4CAF50;
+    margin-bottom: 20px;
+  }
+  
+  .booking-complete p {
+    margin-bottom: 10px;
+    font-size: 18px;
+  }
+
