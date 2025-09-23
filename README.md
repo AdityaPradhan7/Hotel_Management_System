@@ -1,9 +1,8 @@
 # 🌞 Sunshine Hotel - Full-Stack Hotel Management System  
 
-This project is a **full-stack hotel management system** designed for a fictional hotel named **Sunshine Hotel**.  
-It features **both guest and staff portals**, enabling smooth hotel operations such as booking management, room tracking, guest records, and staff controls.  
+This project is a **full-stack hotel management system** designed for a fictional hotel named **Sunshine Hotel**. It features **both guest and staff portals**, enabling smooth hotel operations such as booking management, room tracking, guest records, and staff controls.  
 
-👉 [Project Demonstration (Videos, ER Diagram)](https://drive.google.com/drive/folders/1QiBaghdHoN8BLSTv2eP36mvQJB-lxwCa)  
+👉 [**Project Demonstration (Videos, ER Diagram)**](https://drive.google.com/drive/folders/1QiBaghdHoN8BLSTv2eP36mvQJB-lxwCa)  
 
 ---
 
